@@ -1,2 +1,3 @@
-# toy-linux-container-engine
-A toy container engine (like Docker) for Linux containers
+# Cantaloupe: A minimal container engine
+
+A toy container engine for Linux containers, written in Rust.
